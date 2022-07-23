@@ -1,2 +1,5 @@
 [Enlace al milestone Estudio de viabilidad del sistema](https://github.com/PeterFonkel/ArmySymbology/milestone/2)
 - [Requisitos](Requisitos)
+- [Alternativas](Alternativas)
+- [Cumplimiento de requisitos](Cumplimiento de requisitos)
+- [Matriz de decisión](Matriz de decisión)
