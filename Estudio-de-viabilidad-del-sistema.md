@@ -10,7 +10,30 @@
 | 05         |       2       | Búsqueda de símbolos por filtro de datos                    |   ✅   |   Cliente          |
 | 06         |       3       | Login con email y contraseña                                |         |   Cliente          |
 | 07         |       2       | Gestión de permisos con roles (usuario y administrador)     |   ✅   |   Cliente          |
+| 08         |       1       | Accesible via web sin instalación de aplicaciones de escritorio     |   ✅   |   Cliente          |
 
 - Alternativas
+    - Sistema de carpetas y archivos compartidos en Google Drive organizaos por Tipo. Descarga de la carpeta por parte del usuario para actualizar los icoos cuando necesite usarlos en planeamiennto. 
+        - Coste: gratuito.
+        - Tiempo: 2 dias de organización de archivos.
+
+    - Aplicación WEB de desarrollo propio. FrontEnd Angular, BackEnd JAVA/SPRING, Base de datos SQL en Elephant y almacenamiento de imagenes en Firebase.
+        - Coste desarrolo: Un (1) desarrollador ful stack un mes, 3000 euros.
+        - Coste mantenimiento: 12 euros al mes.
+        - Tiempo: Un (1) mes.
+
+
 - Cumplimiento de requisitos
+
+| **Numero** | **Prioridad** | **Descripción**                                             | **GOOGLE DRIVE** | **APP WEB**  |
+|------------|---------------|-------------------------------------------------------------|---------|--------------------|
+| 01         |       1       | CUD de símbolos, datos e imágenes (administrador)           |       |   ✅  |
+| 02         |       1       | Read de símbolos (usuario)                                  |   ✅    |   ✅    |
+| 03         |       3       | Propuesta de símbolo (usuario)                              |        |   ✅   |
+| 04         |       3       | Aprobar/denegar un símbolo propuesto (administrador)        |         |   ✅   |
+| 05         |       2       | Búsqueda de símbolos por filtro de datos                    |      |   ✅        |
+| 06         |       3       | Login con email y contraseña                                |         |   ✅         |
+| 07         |       2       | Gestión de permisos con roles (usuario y administrador)     |   ✅   |   Cliente          |
+| 08         |       1       | Accesible via web sin instalación de aplicaciones de escritorio     |   ✅   |   Cliente          |
+
 - Matriz de decisión
