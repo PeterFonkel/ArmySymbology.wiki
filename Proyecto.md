@@ -1,3 +1,3 @@
 ## Simbología militar táctica
 
-- [Estudio de la situación actual](#Estudio_de_la_situalcion_actual)
+- [Estudio de la situación inicial](#Estudio_de_la_situalcion_inicial)
