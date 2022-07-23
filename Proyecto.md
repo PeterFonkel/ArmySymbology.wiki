@@ -6,3 +6,4 @@
 - [4. Sprint 1 - Gestión de datos de los símbolos](Sprint-1)
 - [5. Sprint 2 - Imágenes de los símbolos](Sprint-2)
 - [6. Sprint 3 - Seguridad y gestión de roles](Sprint-3)
+- [7. Sprint 4 - Función colaborativa "Proponer simbolo"](Sprint-4)
