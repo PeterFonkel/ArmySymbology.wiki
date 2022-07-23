@@ -1,0 +1,2 @@
+En la actualidad no existe una aplicación que proporcione la simbología militar táctica usada en los esquemas del Proceso Planeamiento de las Operaciones. En general se emplean dibujos realizados por el usuario o imágenes realizadas en powerpoint.
+Esto provoca una falta de estandarización en el empleo de los símbolos y en ocasiones el uso desactualizado de los mismos.
