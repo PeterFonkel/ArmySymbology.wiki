@@ -27,13 +27,13 @@
 
 | **Numero** | **Prioridad** | **Descripción**                                                 | **GOOGLE DRIVE** | **APP WEB**  |
 |------------|---------------|-----------------------------------------------------------------|------------------|--------------|
-| 01         |       1       | CUD de símbolos, datos e imágenes (administrador)               |                  |      ✅      |
+| 01         |       1       | CUD de símbolos, datos e imágenes (administrador)               |        ✅        |      ✅      |
 | 02         |       1       | Read de símbolos (usuario)                                      |        ✅        |      ✅     |
-| 03         |       3       | Propuesta de símbolo (usuario)                                  |                  |      ✅     |
-| 04         |       3       | Aprobar/denegar un símbolo propuesto (administrador)            |                  |      ✅     |
+| 03         |       3       | Propuesta de símbolo (usuario)                                  |        ❓        |      ✅     |
+| 04         |       3       | Aprobar/denegar un símbolo propuesto (administrador)            |        ❓        |      ✅     |
 | 05         |       2       | Búsqueda de símbolos por filtro de datos                        |                  |      ✅     |
 | 06         |       3       | Login con email y contraseña                                    |                  |      ✅     |
-| 07         |       2       | Gestión de permisos con roles (usuario y administrador)         |                  |      ✅     |
+| 07         |       2       | Gestión de permisos con roles (usuario y administrador)         |        ❓        |      ✅     |
 | 08         |       1       | Accesible vía web sin instalación de aplicaciones de escritorio |        ✅        |      ✅     |
 
 - Matriz de decisión
