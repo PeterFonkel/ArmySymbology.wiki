@@ -33,6 +33,7 @@ Para las presentaciones con el cliente se empleará la herramienta Prezi.
     - Plan de desarrollo.
 
         - Programación
+        ![Programa](Imagenes/Programa.png)
 
         - Interfaz de usuario
 
