@@ -25,6 +25,7 @@ Para las presentaciones con el cliente se empleará la herramienta Prezi.
         - Acceso web.
 
         **Casos de Uso**
+        ![Diagrama_de_casos_de_uso](imagenes/Casos_de_uso.png)
 
         **Clases de Dominio**
 
