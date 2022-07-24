@@ -13,12 +13,12 @@
 | 08         |       1       | Accesible via web sin instalación de aplicaciones de escritorio     |   ✅   |   Cliente          |
 
 - Alternativas
-    - Sistema de carpetas y archivos compartidos en Google Drive organizaos por Tipo. Descarga de la carpeta por parte del usuario para actualizar los icoos cuando necesite usarlos en planeamiennto. 
+    - Sistema de carpetas y archivos compartidos en Google Drive organizaos por Tipo. Descarga de la carpeta por parte del usuario para actualizar los iconos cuando necesite usarlos en planeamiento.  Los usuarios tendrán una carpeta con permiso de escritura en la que podrán agregar sus propuestas de iconos a incluir.El acceso se realiza mediante login con GMAIL (requiere cuenta GMAIL).
         - Coste: gratuito.
-        - Tiempo: 2 dias de organización de archivos.
+        - Tiempo: 2 días de organización de archivos.
 
     - Aplicación WEB de desarrollo propio. FrontEnd Angular, BackEnd JAVA/SPRING, Base de datos SQL en Elephant y almacenamiento de imagenes en Firebase.
-        - Coste desarrolo: Un (1) desarrollador ful stack un mes, 3000 euros.
+        - Coste desarrollo: Un (1) desarrollador ful stack un mes, 3000 euros.
         - Coste mantenimiento: 12 euros al mes.
         - Tiempo: Un (1) mes.
 
@@ -36,4 +36,13 @@
 | 07         |       2       | Gestión de permisos con roles (usuario y administrador)         |        ❓        |      ✅     |
 | 08         |       1       | Accesible vía web sin instalación de aplicaciones de escritorio |        ✅        |      ✅     |
 
+    * ❓ Cumplimiento parcial del requisito.
+    * ✅ Cumplimiento total del requisito.
+
 - Matriz de decisión
+
+| ALTERNATIVA  | USABILIDAD | PLANIFICACIÓN | RIESGOS | REQUISITOS | ESCALABILIDAD | MANTENIMIENTO | PUNTUACIÓN PONDERADA |
+|--------------|------------|---------------|---------|------------|---------------|---------------|----------------------|
+| Ponderación  | 0,5        | 0,5           | 1       | 1          | 0,5           | 0,5           |                      |
+| GOOGLE DRIVE | 5          | 10            | 9       | 5          | 3             | 10            | 7                    |
+| APP WEB      | 10         | 3             | 7       | 10         | 8             | 6             | 7,6                  |
