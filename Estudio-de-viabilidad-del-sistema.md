@@ -46,3 +46,8 @@
 | Ponderación  | 0,5        | 0,5           | 1       | 1          | 0,5           | 0,5           |                      |
 | GOOGLE DRIVE | 5          | 10            | 9       | 5          | 3             | 10            | 7                    |
 | APP WEB      | 10         | 3             | 7       | 10         | 8             | 6             | 7,6                  |
+
+
+- Reunión EVS
+
+Aprobada la alternativa de desarrollo propio de una APP WEB.
