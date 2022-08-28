@@ -1,0 +1,1 @@
+[Enlace al milestone SPRINT 3](https://github.com/PeterFonkel/ArmySymbology/milestone/6)
