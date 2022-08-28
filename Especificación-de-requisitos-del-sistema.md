@@ -25,14 +25,17 @@ Para las presentaciones con el cliente se empleará la herramienta Prezi.
         - Acceso web.
 
         **Casos de Uso**
+
         ![Diagrama_de_casos_de_uso](Imagenes/Casos_de_uso.png)
 
         **Clases de Dominio**
+
         ![Diagrama_de_clases](Imagenes/Diagrama_de_clases.png)
 
     - Plan de desarrollo.
 
         - Programación
+
         ![Programa](Imagenes/Programa2.png)
 
         - Interfaz de usuario
